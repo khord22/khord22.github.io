@@ -1,0 +1,842 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>TTB</name>
+			<longname>Microstonesoup — Tattered Toybox</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-14</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>The Mistress of Puppets</name>
+			<text>Vigilance, trample
+Whenever this creature attacks, untap each creature with a string counter on it.
+This creature gets +1/+1 for each creature or artifact with a string counter on it.
+{T}: Put a string counter on target creature or artifact..</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/0.png" num="32">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Toy Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>RGW</manacost>
+				<cmc>3</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Storied Statue</name>
+			<text>Haste
+At the beginning of your upkeep, return this artifact to your hand.
+Book Heirloom {2}{R} (You may cast this card from your graveyard for {2}{R}. If you do it is a Book artifact instead of its other types. It enters with a finality counter.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/1.png" num="25">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Sculpture</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>String To Life</name>
+			<text>Folktale (When this Saga enters, you may tap creatures to put lore counters on it. Each triggers a chapter. Add one after your draw step. Sacrifice after III.)
+I, II, III — You may sacrifice a creature. If you do return target creature card from your graveyard with mana value, power, or toughness equal to that creature&apos;s mana value, power, or toughness.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/2.png" num="38">TTB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W/BW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Thau of Staff and Tome</name>
+			<text>[+1]: Target creature card in your graveyard gains Book Heirloom {3} (You may cast that card from your graveyard for {3}. If you do it is a Book artifact instead of its other types. It enters with a finality counter.)
+[-2]: Draw a card for each Book you control.
+[-8]: You get an emblem with &quot;Sacrifice a Book: Reveal the top card of your library, you may cast it without paying its mana cost. If you don&apos;t, put it into your graveyard&quot;</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/3.png" num="33">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Thau</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2UR</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>When the World Woke Up</name>
+			<text>Folktale (As this Saga enters, you may tap creatures to put lore counters on it. Each triggers a chapter. Add one after your draw step. Sacrifice after III.)
+I — You may play an additional land this turn.
+II — Add {G}{G}.
+III — Mill four cards.
+IV — Until end of turn, you may play lands and cast spells from your graveyard.
+If a card would be put into your graveyard from anywhere this turn, exile that card instead.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/4.png" num="31">TTB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Spawn of the Proofreader</name>
+			<text>Vigilance
+When this creature becomes untapped for the first time each turn, draw a card.
+{8}, {T}: Create a tapped copy of this creature. Activate only as a sorcery.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/5.png" num="6">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Book Inkling</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Book Rifle</name>
+			<text>This Equipment enters with X page counters on it.
+Equipped creature gains reach and gets +X/+X, where X is the number of page counters on this Equipment.
+Equip—Remove a page counter from this Equipment.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/6.png" num="40">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Book Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>X</manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Storyland</name>
+			<text>This land enters tapped.
+{T}: Add one mana of any color, spend this mana only to cast Books, Bards, and Sagas.
+{1}, {T}: Add one mana of any color.
+{6}, {T}: Draw a card.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/7.png" num="44">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Land — Book</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Memoir Shredding</name>
+			<text>Flash
+When this enchantment enters, target player discards a card.
+At the beginning of each players end step if they have no cards in their graveyard, they lose 1 life.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/8.png" num="16">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Words Giving Life</name>
+			<text>When this permanent enters, put a string counter on target artifact or Saga. 
+Noncreature permanents you control with string counters on them are 4/4 creatures in addition to their other types.
+Book Heirloom {2}{U}</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/9.png" num="14">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ambitious Biliomancer</name>
+			<text>As long as you control exactly one other creature, it gains prowess.
+Book Heirloom {UR} (You may cast this card from your graveyard for {UR}. If you do it is a Book artifact instead of its other types. It enters with a finality counter.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/10.png" num="34">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Toy Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>U/RB</manacost>
+				<cmc>2</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scraphall Chaos</name>
+			<text>Folktale (When this Saga enters, you may tap creatures to put lore counters on it. Each triggers a chapter. Add one after your draw step. Sacrifice after III.)
+I — Mill three cards. This Saga deals 1 damage to each opponent for each creature card milled this way.
+II — Gain control of target creature until end of turn. Untap it. It gains haste until end of turn.
+III — Target creature you control fights up to one target creature you don&apos;t control.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/11.png" num="24">TTB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>From Fiber to Thread</name>
+			<text>Folktale (As this Saga enters, you may tap creatures to put lore counters on it. Each triggers a chapter. Add one after your draw step. Sacrifice after III.)
+I — Search your library for a basic Plains card, put it onto the battlefield tapped, then shuffle.
+II — Create a 1/1 white Toy artifact creature token with Vigilance.
+III — Put a +1/+1 counter on each creature you control.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/12.png" num="3">TTB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Tales of the Past</name>
+			<text>When this enchantment enters, mill four cards, then return up to one Saga card and up to one creature card from among them to your hand.
+Whenever the final chapter ability of a Saga you control triggers, creatures you control get +2/+2 and gain trample until end of turn.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/13.png" num="28">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Congragation Casters</name>
+			<text>Hexproof
+This creatures power is equal to the number of enchantments you control plus the number of tapped creatures you control.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/14.png" num="35">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Human Cleric Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/WG/W</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>*/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Royal Illustrator</name>
+			<text>Vigilance
+This creatures power is equal to the number of Books you control, plus the number of cards you&apos;ve drawn this turn.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/15.png" num="11">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Noble Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Strand Binder</name>
+			<text>{T}, Tap two untapped permanents you control: Tap target creature.
+Book Heirloom {1}{W}{U} (You may cast this card from your graveyard for {1}{W}{U}. If you do it is a Book artifact instead of its other types. It enters with a finality counter.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/16.png" num="37">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rabbit Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Young Storytrecker</name>
+			<text>{T}: Add {R} or {G}.
+At the end of combat, if a card entered or left your graveyard this turn, untap this creature.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/17.png" num="39">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Folktale Puppet</name>
+			<text>When this creature becomes tapped for the first time each turn, untap it.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/18.png" num="2">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Toy Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Skybound Puppeteer</name>
+			<text>Flying
+When this creature enters, create a 1/1 white Toy artifact creature token with Vigilance.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/19.png" num="5">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Protect the Petiet</name>
+			<text>Target permanent with mana value 3 or less gains indestructible and &quot;This permanent can&apos;t be sacrificed&quot; until end of turn.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/20.png" num="4">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Strings from the Sky</name>
+			<text>Folktale (When this Saga enters, you may tap creatures to put lore counters on it. Each triggers a chapter. Add one after your draw step. Sacrifice after III.)
+I, II, III, IV — Choose one —
+• Target creature gets +1/+1 until end of turn.
+• Target creature gains flying until end of turn.
+• Tap target creature.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/21.png" num="7">TTB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Librarian of Legacy</name>
+			<text>When this creature enters, draw a card.
+Book Heirloom {U} (You may cast this card from your graveyard for {U}. If you do it is a Book artifact instead of its other types. )</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/22.png" num="9">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Angel of Words</name>
+			<text>This creature has flying as long as you control an artifact.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/23.png" num="8">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Angel Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Misspell</name>
+			<text>As an additional cost to cast this spell untap a tapped creature or artifact you control.
+Counter target spell with mana value less than the mana value of permanents tapped to cast this spell.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/24.png" num="10">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wand of Runes</name>
+			<text>Hexproof
+Equipped creature gets +1/+1 and has &quot;{T}: Surveil 1.&quot; (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
+Equip {1}</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/25.png" num="12">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Memorial Reader</name>
+			<text>Bookcycling {3} ({3}, Discard this card: Search your library for a Book card, reveal it, put it into your hand, then shuffle.)
+Basic Landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/26.png" num="17">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Skeleton</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hungering Shadow</name>
+			<text>When this creature attacks, you may sacrifice a creature or artifact. If you do put a +1/+1 counter on it. It gains menace until end of turn.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/27.png" num="15">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wolf Shade</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Read the Sinister Book</name>
+			<text>If you control an artifact or Saga, look at the top three cards of your library, then put up to two of them back on top of your library in any order and the rest into your graveyard.
+You draw two cards and you lose 2 life.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/28.png" num="18">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Scribe Their Eulogy</name>
+			<text>Until end of turn, target creature you control gains &quot;When this creature dies, return it to the battlefield except its a Book artifact instead of its other types. Put a finality counter on it.&quot;
+Draw a card.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/29.png" num="19">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Inkbleeder</name>
+			<text>Whenever you cast an artifact spell, this creature deals 1 damage to target player.
+Book Heirloom {R} (You may cast this card from your graveyard for {R}. If you do it is a Book artifact instead of its other types. It enters with a finality counter.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/30.png" num="22">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Duet Marrionet</name>
+			<text>Haste
+When this creature enters, create a 1/1 white Toy artifact creature token with Vigilance.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/31.png" num="21">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Toy Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kite-Tale</name>
+			<text>Equipped creature has flying and haste.
+Equip—Tap an untapped Book you control.
+Equip {5}</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/32.png" num="23">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Book Burning</name>
+			<text>Choose one —
+• Destroy target artifact.
+• This spell deals X damage to target creature, where X is 1 plus the number of Books you control.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/33.png" num="20">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tricky Taleteller</name>
+			<text>Trample
+Whenever you cast a Saga spell you may untap target land.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/34.png" num="30">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Faerie</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elder Storytrecker</name>
+			<text>{1}{G}, Sacrifice this creature: Return target Book or Saga card from your graveyard to your hand.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/35.png" num="27">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tales of the Storywoods</name>
+			<text>Folktale (When this Saga enters, you may tap creatures to put lore counters on it. Each triggers a chapter. Add one after your draw step. Sacrifice after III.)
+I, II, III — Mill two cards. If you mill a permanent card this way put a +1/+1 counter on target creature you control.
+IV — Create a 4/4 black Shade token.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/36.png" num="29">TTB</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Charming Storybubble</name>
+			<text>Choose one —
+• Search your library for a basic land card, put it into your hand. Then shuffle.
+• Put a lore counter on target Saga you control.
+• Untap target tapped creature you control.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/37.png" num="26">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dramatist&apos;s Puppet</name>
+			<text>When this creature enters, for each kind of counter on target permanent, put another counter of that kind on it or remove one from it.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/38.png" num="41">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wizard&apos;s Storybook</name>
+			<text>{T}: Add one mana of any color. Spend this mana only to cast instant, sorcery, or Book spells.
+{1}{G}, {T}, Sacrifice this artifact: Return target instant, sorcery, or enchantment card from your graveyard to your hand.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/39.png" num="13">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Book</type>
+				<maintype>Artifact</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Talehearth</name>
+			<text>This land enters tapped unless you control a Saga.
+{T}: Add {R}, {G}, or {W}.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/40.png" num="45">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WRG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Inscribed Doll</name>
+			<text>{2}, {T}: Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/41.png" num="42">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Book Toy</type>
+				<maintype>Creature</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elementary Storymage</name>
+			<text>Basic Landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/42.png" num="1">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Obituarize</name>
+			<text>Exile target creature card with mana Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/43.png" num="36">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W/BW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Memorial Library</name>
+			<text>This land enters tapped unless you control a Book 
+{T}: Add {U}, {B}, or {R}.</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/44.png" num="43">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UBR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Toy TTB</name>
+			<text>Vigilance</text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/45.png" num="1">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Toy</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Shade TTB</name>
+			<text></text>
+			<set rarity="rare" picurl="https://khord22.github.io/sets/TTB-files/img/46.png" num="2">TTB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Shade</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

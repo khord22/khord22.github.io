@@ -1823,7 +1823,7 @@
 		{
 			"name": "Olgal Guardian",
 			"rarity": "uncommon",
-			"mana_cost": "{2}{2}{2}{2}",
+			"mana_cost": "{2/C}{2/C}{2/C}{2/C}",
 			"type": "Artifact Creature — Golem",
 			"collector_number": "252",
 			"image_uris": {
@@ -2073,7 +2073,7 @@
 		{
 			"name": "The Mumur Awakened",
 			"rarity": "rare",
-			"mana_cost": "{2}{2}{2}{2}{2}",
+			"mana_cost": "{2/C}{2/C}{2/C}{2/C}{2/C}",
 			"type": "Legendary Enchantment Creature — Bard",
 			"collector_number": "4",
 			"image_uris": {
@@ -2543,7 +2543,7 @@
 		{
 			"name": "The Oldest Story",
 			"rarity": "rare",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{2/C}{G}",
 			"type": "Enchantment — Saga",
 			"collector_number": "141",
 			"image_uris": {
@@ -2613,7 +2613,7 @@
 		{
 			"name": "Amplification Construct",
 			"rarity": "rare",
-			"mana_cost": "{2}{U}",
+			"mana_cost": "{2/C}{U}",
 			"type": "Artifact Creature — Construct",
 			"collector_number": "39",
 			"image_uris": {
@@ -3254,8 +3254,125 @@
 	8 Crumbling Ruin
 	8 Olgal's Calling
 	8 Standard Repertoire
+	8 Choir Loft
+	8 Vocalists Round
+	8 Reverberant Shore
+	8 Anechoic Chamber
+	8 Crumbling Stage
 	8 Self-Assuring Siren
 	8 Sudden Screeching
+[common | masterpiece(1)]
+	8 Backup Singer
+	8 Mute Healer
+	8 Countros Soprano
+	8 Amphiteater Listener
+	8 Overeager Audience
+	8 Countros Ringer
+	8 Echo of Delight
+	8 Resolute Melody
+	8 Imprison Composer
+	8 Accoustic Reflections
+	8 Even Stars Fall
+	8 Rondelli Recruiter
+	8 Olgal Shore Guardian
+	8 Mistral Singer
+	8 Phase Inverter
+	8 Echo of Complexity
+	8 Auditioning Canon
+	8 Dream Songs
+	8 Thirst for Meaning
+	8 Performers Only
+	8 Tuck Within Harmony
+	8 Reminiscent Tune
+	8 Decreshh Revenant
+	8 Subtle Silencer
+	8 Mourning Soliliquist
+	8 Caller of Ravens
+	8 Finale Reveler
+	8 Echo of Silence
+	8 Call of the Cruel
+	8 Write Your Requiem
+	8 Discordant Ditty
+	8 Cut to Silence
+	8 Life's Echo
+	8 Vivace Vocalist
+	8 Dwarven Forge-Chanter
+	8 Scorned Diva
+	8 Cadence Contralto
+	8 Siren Tracker
+	8 Echo of Embers
+	8 Flaming Resolution
+	8 Crooning Stage
+	8 Set the Setlist
+	8 Accelerando
+	8 Hearty Chanter
+	8 Climbing Ivy
+	8 Harmony Essence
+	8 Storykeeper
+	8 Nature's Duet
+	8 Echo of Family
+	8 Doubletime Diva
+	8 Follow the Murmur
+	8 Echoed Ambush
+	8 Modal Harmonization
+	8 Step Back
+	8 Grave Requiem
+	8 Permanent Caesura
+	8 Short-Lived Soloist
+	8 Understudied Soloist
+	8 Choir of Spirits
+	8 Sparkling Finale
+	8 Countros Assailants
+	8 Countros Figurehead
+	8 Shattering Song
+	8 Ottava Angel
+	8 Shoreline Sonicist
+	8 Mycosong Dryad
+	8 Murmur Echoer
+	8 Olgal Murmur Leader
+	8 Suddenstar's Gift
+	8 Reoccuring Terror
+	8 Song-Calmed Beast
+	8 Olgal Researcher
+	8 Gathering Whispers
+	8 Rampaging Bellower
+	8 Snapjaw Serpent
+	8 Grandstaff Genius
+	8 Da Cappa al Coda
+	8 Descending Line
+	8 Requiem Automata
+	8 Soaring Melody
+	8 Prismite
+	8 Crumbling Ruin
+	8 Olgal's Calling
+	8 Standard Repertoire
+	8 Choir Loft
+	8 Vocalists Round
+	8 Reverberant Shore
+	8 Anechoic Chamber
+	8 Crumbling Stage
+	8 Self-Assuring Siren
+	8 Sudden Screeching
+	3 Ascent of the Worthy
+	3 Binding of the Old Gods
+	3 Bounty of the Luxa
+	3 Frenzied Fugue
+	3 Korvold and the Noble Thief
+	3 Lilting Refrain
+	3 Lorehold Excavation
+	3 Love Song of Night and Day
+	3 No Rest for the Wicked
+	3 Quicksilver Dagger
+	3 Second Wind
+	3 Serra's Embrace
+	3 Song of Freyalise
+	3 Song of Serenity
+	3 Song of the Dryads
+	3 Songbirds' Blessing
+	3 The Bath Song
+	3 The Eldest Reborn
+	3 Torch Song
+	3 Vile Requiem
 [foil(1)]
 	12 Backup Singer
 	12 Mute Healer
@@ -3357,6 +3474,11 @@
 	12 Standard Repertoire
 	6 Mnemonic Tune
 	6 Ruins of Olgal
+	12 Choir Loft
+	12 Vocalists Round
+	12 Reverberant Shore
+	12 Anechoic Chamber
+	12 Crumbling Stage
 	6 Whining Whisps
 	6 Encore Sibyl
 	6 Polyphonist
@@ -3619,6 +3741,11 @@
 	6 Standard Repertoire
 	15 Mnemonic Tune
 	15 Ruins of Olgal
+	6 Choir Loft
+	6 Vocalists Round
+	6 Reverberant Shore
+	6 Anechoic Chamber
+	6 Crumbling Stage
 	15 Whining Whisps
 	15 Encore Sibyl
 	15 Polyphonist
@@ -3780,121 +3907,3 @@
 	15 Olgal Composer
 	6 Sudden Screeching
 	15 Beat Boxer
-[specialcommon(1)]
-	8 Backup Singer
-	8 Mute Healer
-	8 Countros Soprano
-	8 Amphiteater Listener
-	8 Overeager Audience
-	8 Countros Ringer
-	8 Echo of Delight
-	8 Resolute Melody
-	8 Imprison Composer
-	8 Accoustic Reflections
-	8 Even Stars Fall
-	8 Rondelli Recruiter
-	8 Olgal Shore Guardian
-	8 Mistral Singer
-	8 Phase Inverter
-	8 Echo of Complexity
-	8 Auditioning Canon
-	8 Dream Songs
-	8 Thirst for Meaning
-	8 Performers Only
-	8 Tuck Within Harmony
-	8 Reminiscent Tune
-	8 Decreshh Revenant
-	8 Subtle Silencer
-	8 Mourning Soliliquist
-	8 Caller of Ravens
-	8 Finale Reveler
-	8 Echo of Silence
-	8 Call of the Cruel
-	8 Write Your Requiem
-	8 Discordant Ditty
-	8 Cut to Silence
-	8 Life's Echo
-	8 Vivace Vocalist
-	8 Dwarven Forge-Chanter
-	8 Scorned Diva
-	8 Cadence Contralto
-	8 Siren Tracker
-	8 Echo of Embers
-	8 Flaming Resolution
-	8 Crooning Stage
-	8 Set the Setlist
-	8 Accelerando
-	8 Hearty Chanter
-	8 Climbing Ivy
-	8 Harmony Essence
-	8 Storykeeper
-	8 Nature's Duet
-	8 Echo of Family
-	8 Doubletime Diva
-	8 Follow the Murmur
-	8 Echoed Ambush
-	8 Modal Harmonization
-	8 Step Back
-	8 Grave Requiem
-	8 Permanent Caesura
-	8 Short-Lived Soloist
-	8 Understudied Soloist
-	8 Choir of Spirits
-	8 Sparkling Finale
-	8 Countros Assailants
-	8 Countros Figurehead
-	8 Shattering Song
-	8 Ottava Angel
-	8 Shoreline Sonicist
-	8 Mycosong Dryad
-	8 Murmur Echoer
-	8 Olgal Murmur Leader
-	8 Suddenstar's Gift
-	8 Reoccuring Terror
-	8 Song-Calmed Beast
-	8 Olgal Researcher
-	8 Gathering Whispers
-	8 Rampaging Bellower
-	8 Snapjaw Serpent
-	8 Grandstaff Genius
-	8 Da Cappa al Coda
-	8 Descending Line
-	8 Requiem Automata
-	8 Soaring Melody
-	8 Prismite
-	8 Crumbling Ruin
-	8 Olgal's Calling
-	8 Standard Repertoire
-	8 Self-Assuring Siren
-	8 Sudden Screeching
-	6 Love Song of Night and Day
-	6 Serra's Embrace
-	6 Songbirds' Blessing
-	6 The Bath Song
-	6 Lilting Refrain
-	6 Second Wind
-	6 The Eldest Reborn
-	6 No Rest for the Wicked
-	6 Vile Requiem
-	6 Frenzied Fugue
- 	6 Korvold and the Noble Thief
-	6 Torch Song
-	6 Song of Freyalise
-	6 Song of Serenity
-	6 Song of the Dryads
-	6 Ascent of the Worthy
-	6 Binding of the Old Gods
-	6 Bounty of the Luxa
-	6 Lorehold Excavation
-	6 Quicksilver Dagger
-[Land (1)]
-	4 Plains
-	4 Island
-	4 Swamp
-	4 Mountain
-	4 Forest
-	4 Anechoic Chamber
-	4 Choir Loft
-	4 Crumbling Stage
-	4 Reverberant Shore
-	4 Vocalists Round

@@ -4,6 +4,7 @@
         "number": 28,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "185"
     },
     {
@@ -11,6 +12,7 @@
         "number": 38,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "190"
     },
     {
@@ -18,6 +20,7 @@
         "number": 86,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "193"
     },
     {
@@ -25,6 +28,7 @@
         "number": 99,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "197"
     },
     {
@@ -32,6 +36,7 @@
         "number": 139,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "202"
     },
     {
@@ -39,6 +44,7 @@
         "number": 33,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "227"
     },
     {
@@ -46,6 +52,7 @@
         "number": 40,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "189"
     },
     {
@@ -53,6 +60,7 @@
         "number": 92,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "194"
     },
     {
@@ -60,6 +68,7 @@
         "number": 118,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "218"
     },
     {
@@ -67,6 +76,7 @@
         "number": 132,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "214"
     },
     {
@@ -74,6 +84,7 @@
         "number": 23,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "246"
     },
     {
@@ -81,6 +92,7 @@
         "number": 39,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "261"
     },
     {
@@ -88,6 +100,7 @@
         "number": 67,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "230"
     },
     {
@@ -95,6 +108,7 @@
         "number": 97,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "237"
     },
     {
@@ -102,6 +116,7 @@
         "number": 141,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "254"
     },
     {
@@ -109,6 +124,7 @@
         "number": 27,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "226"
     },
     {
@@ -116,6 +132,7 @@
         "number": 48,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "242"
     },
     {
@@ -123,6 +140,7 @@
         "number": 79,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "231"
     },
     {
@@ -130,6 +148,7 @@
         "number": 111,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "238"
     },
     {
@@ -137,6 +156,7 @@
         "number": 142,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "253"
     },
     {
@@ -144,6 +164,7 @@
         "number": 29,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "186"
     },
     {
@@ -151,6 +172,7 @@
         "number": 59,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "241"
     },
     {
@@ -158,6 +180,7 @@
         "number": 80,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "209"
     },
     {
@@ -165,6 +188,7 @@
         "number": 112,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "259"
     },
     {
@@ -172,6 +196,7 @@
         "number": 145,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "234"
     },
     {
@@ -179,6 +204,7 @@
         "number": 35,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "245"
     },
     {
@@ -186,6 +212,7 @@
         "number": 60,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "223"
     },
     {
@@ -193,6 +220,7 @@
         "number": 83,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "249"
     },
     {
@@ -200,6 +228,7 @@
         "number": 113,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "219"
     },
     {
@@ -207,6 +236,7 @@
         "number": 151,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "213"
     },
     {
@@ -214,6 +244,7 @@
         "number": 36,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "263"
     },
     {
@@ -221,6 +252,7 @@
         "number": 66,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "222"
     },
     {
@@ -228,6 +260,7 @@
         "number": 87,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "210"
     },
     {
@@ -235,6 +268,7 @@
         "number": 122,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "198"
     },
     {
@@ -242,6 +276,7 @@
         "number": 124,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "268"
     },
     {
@@ -249,6 +284,7 @@
         "number": 10,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "123"
     },
     {
@@ -256,6 +292,7 @@
         "number": 42,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "19"
     },
     {
@@ -263,6 +300,7 @@
         "number": 68,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "114"
     },
     {
@@ -270,6 +308,7 @@
         "number": 102,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "140"
     },
     {
@@ -277,6 +316,7 @@
         "number": 126,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "165"
     },
     {
@@ -284,6 +324,7 @@
         "number": 13,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "265"
     },
     {
@@ -291,6 +332,7 @@
         "number": 44,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "122"
     },
     {
@@ -298,6 +340,7 @@
         "number": 73,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "136"
     },
     {
@@ -305,6 +348,7 @@
         "number": 104,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "143"
     },
     {
@@ -312,6 +356,7 @@
         "number": 127,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "168"
     },
     {
@@ -319,6 +364,7 @@
         "number": 16,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "128"
     },
     {
@@ -326,6 +372,7 @@
         "number": 45,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "167"
     },
     {
@@ -333,6 +380,7 @@
         "number": 76,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "109"
     },
     {
@@ -340,6 +388,7 @@
         "number": 105,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "153"
     },
     {
@@ -347,6 +396,7 @@
         "number": 131,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "58"
     },
     {
@@ -354,6 +404,7 @@
         "number": 17,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "11"
     },
     {
@@ -361,6 +412,7 @@
         "number": 50,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "266"
     },
     {
@@ -368,6 +420,7 @@
         "number": 77,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "115"
     },
     {
@@ -375,6 +428,7 @@
         "number": 106,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "46"
     },
     {
@@ -382,6 +436,7 @@
         "number": 137,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "156"
     },
     {
@@ -389,6 +444,7 @@
         "number": 21,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "126"
     },
     {
@@ -396,6 +452,7 @@
         "number": 53,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "171"
     },
     {
@@ -403,6 +460,7 @@
         "number": 81,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "113"
     },
     {
@@ -410,6 +468,7 @@
         "number": 107,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "45"
     },
     {
@@ -417,6 +476,7 @@
         "number": 143,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "155"
     },
     {
@@ -424,6 +484,7 @@
         "number": 26,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "110"
     },
     {
@@ -431,6 +492,7 @@
         "number": 55,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "154"
     },
     {
@@ -438,6 +500,7 @@
         "number": 82,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "112"
     },
     {
@@ -445,6 +508,7 @@
         "number": 108,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "151"
     },
     {
@@ -452,6 +516,7 @@
         "number": 144,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "164"
     },
     {
@@ -459,6 +524,7 @@
         "number": 31,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "125"
     },
     {
@@ -466,6 +532,7 @@
         "number": 58,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "169"
     },
     {
@@ -473,6 +540,7 @@
         "number": 88,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "124"
     },
     {
@@ -480,6 +548,7 @@
         "number": 109,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "150"
     },
     {
@@ -487,6 +556,7 @@
         "number": 147,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "166"
     },
     {
@@ -494,6 +564,7 @@
         "number": 32,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "127"
     },
     {
@@ -501,6 +572,7 @@
         "number": 61,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "170"
     },
     {
@@ -508,6 +580,7 @@
         "number": 89,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "111"
     },
     {
@@ -515,6 +588,7 @@
         "number": 117,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "141"
     },
     {
@@ -522,6 +596,7 @@
         "number": 149,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "157"
     },
     {
@@ -529,6 +604,7 @@
         "number": 34,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "129"
     },
     {
@@ -536,6 +612,7 @@
         "number": 62,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "152"
     },
     {
@@ -543,6 +620,7 @@
         "number": 93,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "35"
     },
     {
@@ -550,6 +628,7 @@
         "number": 119,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "142"
     },
     {
@@ -557,6 +636,7 @@
         "number": 150,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "139"
     },
     {
@@ -564,6 +644,7 @@
         "number": 37,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "108"
     },
     {
@@ -571,6 +652,7 @@
         "number": 63,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "137"
     },
     {
@@ -578,6 +660,7 @@
         "number": 69,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "30"
     },
     {
@@ -585,6 +668,7 @@
         "number": 121,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "138"
     },
     {
@@ -592,6 +676,7 @@
         "number": 125,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "49"
     },
     {
@@ -599,6 +684,7 @@
         "number": 9,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "9"
     },
     {
@@ -606,6 +692,7 @@
         "number": 41,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "17"
     },
     {
@@ -613,6 +700,7 @@
         "number": 70,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "27"
     },
     {
@@ -620,6 +708,7 @@
         "number": 95,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "47"
     },
     {
@@ -627,6 +716,7 @@
         "number": 128,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "54"
     },
     {
@@ -634,6 +724,7 @@
         "number": 11,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "3"
     },
     {
@@ -641,6 +732,7 @@
         "number": 43,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "18"
     },
     {
@@ -648,6 +740,7 @@
         "number": 71,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "33"
     },
     {
@@ -655,6 +748,7 @@
         "number": 96,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "39"
     },
     {
@@ -662,6 +756,7 @@
         "number": 129,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "53"
     },
     {
@@ -669,6 +764,7 @@
         "number": 12,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "0"
     },
     {
@@ -676,6 +772,7 @@
         "number": 46,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "16"
     },
     {
@@ -683,6 +780,7 @@
         "number": 72,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "24"
     },
     {
@@ -690,6 +788,7 @@
         "number": 98,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "43"
     },
     {
@@ -697,6 +796,7 @@
         "number": 130,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "56"
     },
     {
@@ -704,6 +804,7 @@
         "number": 14,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "5"
     },
     {
@@ -711,6 +812,7 @@
         "number": 49,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "14"
     },
     {
@@ -718,6 +820,7 @@
         "number": 74,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "32"
     },
     {
@@ -725,6 +828,7 @@
         "number": 100,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "37"
     },
     {
@@ -732,6 +836,7 @@
         "number": 133,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "55"
     },
     {
@@ -739,6 +844,7 @@
         "number": 15,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "2"
     },
     {
@@ -746,6 +852,7 @@
         "number": 51,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "13"
     },
     {
@@ -753,6 +860,7 @@
         "number": 75,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "29"
     },
     {
@@ -760,6 +868,7 @@
         "number": 101,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "41"
     },
     {
@@ -767,6 +876,7 @@
         "number": 135,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "50"
     },
     {
@@ -774,6 +884,7 @@
         "number": 18,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "6"
     },
     {
@@ -781,6 +892,7 @@
         "number": 52,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "21"
     },
     {
@@ -788,6 +900,7 @@
         "number": 78,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "28"
     },
     {
@@ -795,6 +908,7 @@
         "number": 103,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "42"
     },
     {
@@ -802,6 +916,7 @@
         "number": 136,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "48"
     },
     {
@@ -809,6 +924,7 @@
         "number": 19,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "10"
     },
     {
@@ -816,6 +932,7 @@
         "number": 54,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "15"
     },
     {
@@ -823,6 +940,7 @@
         "number": 84,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "34"
     },
     {
@@ -830,6 +948,7 @@
         "number": 114,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "38"
     },
     {
@@ -837,6 +956,7 @@
         "number": 138,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "57"
     },
     {
@@ -844,6 +964,7 @@
         "number": 20,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "8"
     },
     {
@@ -851,6 +972,7 @@
         "number": 56,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "23"
     },
     {
@@ -858,6 +980,7 @@
         "number": 85,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "26"
     },
     {
@@ -865,6 +988,7 @@
         "number": 115,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "44"
     },
     {
@@ -872,6 +996,7 @@
         "number": 140,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "52"
     },
     {
@@ -879,6 +1004,7 @@
         "number": 22,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "1"
     },
     {
@@ -886,6 +1012,7 @@
         "number": 57,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "12"
     },
     {
@@ -893,6 +1020,7 @@
         "number": 90,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "25"
     },
     {
@@ -900,6 +1028,7 @@
         "number": 116,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "40"
     },
     {
@@ -907,6 +1036,7 @@
         "number": 146,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "59"
     },
     {
@@ -914,6 +1044,7 @@
         "number": 24,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "4"
     },
     {
@@ -921,6 +1052,7 @@
         "number": 64,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "20"
     },
     {
@@ -928,6 +1060,7 @@
         "number": 94,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "31"
     },
     {
@@ -935,6 +1068,7 @@
         "number": 120,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "267"
     },
     {
@@ -942,6 +1076,7 @@
         "number": 148,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "51"
     },
     {
@@ -949,6 +1084,7 @@
         "number": 30,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "7"
     },
     {
@@ -956,6 +1092,7 @@
         "number": 65,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "22"
     },
     {
@@ -966,6 +1103,7 @@
         "number": 123,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "36"
     },
     {
@@ -991,6 +1129,7 @@
         "number": 180,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "228"
     },
     {
@@ -998,6 +1137,7 @@
         "number": 166,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "191"
     },
     {
@@ -1005,6 +1145,7 @@
         "number": 169,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "196"
     },
     {
@@ -1012,6 +1153,7 @@
         "number": 167,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "221"
     },
     {
@@ -1019,6 +1161,7 @@
         "number": 191,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "203"
     },
     {
@@ -1026,6 +1169,7 @@
         "number": 183,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "188"
     },
     {
@@ -1033,6 +1177,7 @@
         "number": 198,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "225"
     },
     {
@@ -1040,6 +1185,7 @@
         "number": 185,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "195"
     },
     {
@@ -1047,6 +1193,7 @@
         "number": 170,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "220"
     },
     {
@@ -1054,6 +1201,7 @@
         "number": 220,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "215"
     },
     {
@@ -1061,6 +1209,7 @@
         "number": 176,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "229"
     },
     {
@@ -1068,6 +1217,7 @@
         "number": 171,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "192"
     },
     {
@@ -1075,6 +1225,7 @@
         "number": 165,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "232"
     },
     {
@@ -1082,6 +1233,7 @@
         "number": 154,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "200"
     },
     {
@@ -1089,6 +1241,7 @@
         "number": 152,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "204"
     },
     {
@@ -1096,6 +1249,7 @@
         "number": 201,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "247"
     },
     {
@@ -1103,6 +1257,7 @@
         "number": 193,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "224"
     },
     {
@@ -1110,6 +1265,7 @@
         "number": 192,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "211"
     },
     {
@@ -1117,6 +1273,7 @@
         "number": 161,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "239"
     },
     {
@@ -1124,6 +1281,7 @@
         "number": 186,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "255"
     },
     {
@@ -1131,6 +1289,7 @@
         "number": 202,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "264"
     },
     {
@@ -1138,6 +1297,7 @@
         "number": 194,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "244"
     },
     {
@@ -1145,6 +1305,7 @@
         "number": 200,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "250"
     },
     {
@@ -1152,6 +1313,7 @@
         "number": 162,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "260"
     },
     {
@@ -1159,6 +1321,7 @@
         "number": 209,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "235"
     },
     {
@@ -1166,6 +1329,7 @@
         "number": 208,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "248"
     },
     {
@@ -1173,6 +1337,7 @@
         "number": 199,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "262"
     },
     {
@@ -1180,6 +1345,7 @@
         "number": 207,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "212"
     },
     {
@@ -1187,6 +1353,7 @@
         "number": 181,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "240"
     },
     {
@@ -1194,6 +1361,7 @@
         "number": 210,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "236"
     },
     {
@@ -1201,6 +1369,7 @@
         "number": 247,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "187"
     },
     {
@@ -1208,6 +1377,7 @@
         "number": 213,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "243"
     },
     {
@@ -1215,6 +1385,7 @@
         "number": 227,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "233"
     },
     {
@@ -1222,6 +1393,7 @@
         "number": 232,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "199"
     },
     {
@@ -1229,6 +1401,7 @@
         "number": 230,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "256"
     },
     {
@@ -1236,6 +1409,7 @@
         "number": 155,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "132"
     },
     {
@@ -1243,6 +1417,7 @@
         "number": 160,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "87"
     },
     {
@@ -1250,6 +1425,7 @@
         "number": 168,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "117"
     },
     {
@@ -1257,6 +1433,7 @@
         "number": 153,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "144"
     },
     {
@@ -1264,6 +1441,7 @@
         "number": 157,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "159"
     },
     {
@@ -1271,6 +1449,7 @@
         "number": 156,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "61"
     },
     {
@@ -1278,6 +1457,7 @@
         "number": 163,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "173"
     },
     {
@@ -1285,6 +1465,7 @@
         "number": 178,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "116"
     },
     {
@@ -1292,6 +1473,7 @@
         "number": 177,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "146"
     },
     {
@@ -1299,6 +1481,7 @@
         "number": 158,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "74"
     },
     {
@@ -1306,6 +1489,7 @@
         "number": 174,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "130"
     },
     {
@@ -1313,6 +1497,7 @@
         "number": 179,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "174"
     },
     {
@@ -1320,6 +1505,7 @@
         "number": 182,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "81"
     },
     {
@@ -1327,6 +1513,7 @@
         "number": 204,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "68"
     },
     {
@@ -1334,6 +1521,7 @@
         "number": 164,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "158"
     },
     {
@@ -1341,6 +1529,7 @@
         "number": 175,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "131"
     },
     {
@@ -1348,6 +1537,7 @@
         "number": 189,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "85"
     },
     {
@@ -1355,6 +1545,7 @@
         "number": 187,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "118"
     },
     {
@@ -1362,6 +1553,7 @@
         "number": 206,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "145"
     },
     {
@@ -1369,6 +1561,7 @@
         "number": 196,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "160"
     },
     {
@@ -1376,6 +1569,7 @@
         "number": 223,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "121"
     },
     {
@@ -1383,6 +1577,7 @@
         "number": 214,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "176"
     },
     {
@@ -1390,6 +1585,7 @@
         "number": 212,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "134"
     },
     {
@@ -1397,6 +1593,7 @@
         "number": 211,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "148"
     },
     {
@@ -1404,6 +1601,7 @@
         "number": 217,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "175"
     },
     {
@@ -1411,6 +1609,7 @@
         "number": 224,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "119"
     },
     {
@@ -1418,6 +1617,7 @@
         "number": 237,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "161"
     },
     {
@@ -1425,6 +1625,7 @@
         "number": 225,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "135"
     },
     {
@@ -1432,6 +1633,7 @@
         "number": 221,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "149"
     },
     {
@@ -1439,6 +1641,7 @@
         "number": 235,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "162"
     },
     {
@@ -1446,6 +1649,7 @@
         "number": 248,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "120"
     },
     {
@@ -1453,6 +1657,7 @@
         "number": 240,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "163"
     },
     {
@@ -1460,6 +1665,7 @@
         "number": 229,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "147"
     },
     {
@@ -1467,6 +1673,7 @@
         "number": 233,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "133"
     },
     {
@@ -1474,6 +1681,7 @@
         "number": 244,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "177"
     },
     {
@@ -1481,6 +1689,7 @@
         "number": 159,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "65"
     },
     {
@@ -1488,6 +1697,7 @@
         "number": 172,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "86"
     },
     {
@@ -1495,6 +1705,7 @@
         "number": 188,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "80"
     },
     {
@@ -1502,6 +1713,7 @@
         "number": 190,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "71"
     },
     {
@@ -1509,6 +1721,7 @@
         "number": 184,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "73"
     },
     {
@@ -1516,6 +1729,7 @@
         "number": 173,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "60"
     },
     {
@@ -1523,6 +1737,7 @@
         "number": 195,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "172"
     },
     {
@@ -1530,6 +1745,7 @@
         "number": 219,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "89"
     },
     {
@@ -1537,6 +1753,7 @@
         "number": 205,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "66"
     },
     {
@@ -1544,6 +1761,7 @@
         "number": 197,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "72"
     },
     {
@@ -1551,6 +1769,7 @@
         "number": 231,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "62"
     },
     {
@@ -1558,6 +1777,7 @@
         "number": 218,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "88"
     },
     {
@@ -1565,6 +1785,7 @@
         "number": 222,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "82"
     },
     {
@@ -1572,6 +1793,7 @@
         "number": 215,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "67"
     },
     {
@@ -1579,6 +1801,7 @@
         "number": 226,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "75"
     },
     {
@@ -1586,6 +1809,7 @@
         "number": 239,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "63"
     },
     {
@@ -1593,6 +1817,7 @@
         "number": 234,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "83"
     },
     {
@@ -1600,6 +1825,7 @@
         "number": 236,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "78"
     },
     {
@@ -1607,6 +1833,7 @@
         "number": 216,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "69"
     },
     {
@@ -1614,6 +1841,7 @@
         "number": 228,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "76"
     },
     {
@@ -1621,6 +1849,7 @@
         "number": 246,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "64"
     },
     {
@@ -1628,6 +1857,7 @@
         "number": 241,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "84"
     },
     {
@@ -1635,6 +1865,7 @@
         "number": 242,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "79"
     },
     {
@@ -1642,6 +1873,7 @@
         "number": 238,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "70"
     },
     {
@@ -1649,6 +1881,7 @@
         "number": 243,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "77"
     },
     {
@@ -1671,6 +1904,7 @@
         "number": 245,
         "shape": "planeswalker",
         "set": "VGE",
+        "rotated": false,
         "position": "201"
     },
     {
@@ -1678,6 +1912,7 @@
         "number": 203,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "208"
     },
     {
@@ -1707,6 +1942,7 @@
         "number": 2,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "252"
     },
     {
@@ -1714,6 +1950,7 @@
         "number": 4,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "207"
     },
     {
@@ -1721,6 +1958,7 @@
         "number": 250,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "251"
     },
     {
@@ -1728,6 +1966,7 @@
         "number": 1,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "91"
     },
     {
@@ -1735,6 +1974,7 @@
         "number": 3,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "98"
     },
     {
@@ -1742,6 +1982,7 @@
         "number": 249,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "179"
     },
     {
@@ -1749,6 +1990,7 @@
         "number": 252,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "182"
     },
     {
@@ -1756,6 +1998,7 @@
         "number": 254,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "95"
     },
     {
@@ -1763,6 +2006,7 @@
         "number": 256,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "180"
     },
     {
@@ -1770,6 +2014,7 @@
         "number": 257,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "178"
     },
     {
@@ -1777,6 +2022,7 @@
         "number": 258,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "181"
     },
     {
@@ -1784,6 +2030,7 @@
         "number": 6,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "96"
     },
     {
@@ -1791,6 +2038,7 @@
         "number": 7,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "92"
     },
     {
@@ -1798,6 +2046,7 @@
         "number": 8,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "97"
     },
     {
@@ -1805,6 +2054,7 @@
         "number": 251,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "94"
     },
     {
@@ -1812,6 +2062,7 @@
         "number": 253,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "93"
     },
     {
@@ -1819,6 +2070,7 @@
         "number": 255,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "90"
     },
     {
@@ -1848,6 +2100,7 @@
         "number": 265,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "205"
     },
     {
@@ -1855,6 +2108,7 @@
         "number": 269,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "206"
     },
     {
@@ -1862,6 +2116,7 @@
         "number": 264,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "257"
     },
     {
@@ -1869,6 +2124,7 @@
         "number": 270,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "216"
     },
     {
@@ -1876,6 +2132,7 @@
         "number": 267,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "258"
     },
     {
@@ -1898,6 +2155,7 @@
         "number": 263,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "104"
     },
     {
@@ -1905,6 +2163,7 @@
         "number": 271,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "101"
     },
     {
@@ -1912,6 +2171,7 @@
         "number": 260,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "103"
     },
     {
@@ -1919,6 +2179,7 @@
         "number": 262,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "100"
     },
     {
@@ -1926,6 +2187,7 @@
         "number": 266,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "102"
     },
     {
@@ -1948,6 +2210,7 @@
         "number": 272,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "217"
     },
     {
@@ -1955,6 +2218,7 @@
         "number": 259,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "183"
     },
     {
@@ -1962,6 +2226,7 @@
         "number": 261,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "184"
     },
     {
@@ -1969,6 +2234,7 @@
         "number": 268,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "99"
     },
     {
@@ -1994,6 +2260,7 @@
         "number": 134,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "269"
     },
     {
@@ -2001,6 +2268,7 @@
         "number": 47,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "270"
     },
     {
@@ -2008,6 +2276,7 @@
         "number": 110,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "271"
     },
     {
@@ -2015,6 +2284,7 @@
         "number": 25,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "272"
     },
     {
@@ -2022,6 +2292,7 @@
         "number": 91,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "273"
     },
     {
@@ -2042,6 +2313,7 @@
         "number": 5,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "294"
     },
     {
@@ -2049,6 +2321,7 @@
         "number": 7,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "106"
     },
     {
@@ -2056,6 +2329,7 @@
         "number": 1,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "297"
     },
     {
@@ -2063,6 +2337,7 @@
         "number": 2,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "298"
     },
     {
@@ -2070,6 +2345,7 @@
         "number": 3,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "107"
     },
     {
@@ -2077,6 +2353,7 @@
         "number": 4,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "296"
     },
     {
@@ -2084,6 +2361,7 @@
         "number": 5,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "295"
     },
     {
@@ -2091,6 +2369,7 @@
         "number": 6,
         "shape": "token",
         "set": "VGE",
+        "rotated": false,
         "position": "105"
     },
     {
@@ -2117,6 +2396,7 @@
         "number": 1,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "281"
     },
     {
@@ -2124,6 +2404,7 @@
         "number": 2,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "285"
     },
     {
@@ -2131,6 +2412,7 @@
         "number": 3,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "289"
     },
     {
@@ -2138,6 +2420,7 @@
         "number": 4,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "290"
     },
     {
@@ -2145,6 +2428,7 @@
         "number": 5,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "279"
     },
     {
@@ -2152,6 +2436,7 @@
         "number": 6,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "284"
     },
     {
@@ -2159,6 +2444,7 @@
         "number": 7,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "291"
     },
     {
@@ -2166,6 +2452,7 @@
         "number": 8,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "282"
     },
     {
@@ -2173,6 +2460,7 @@
         "number": 9,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "293"
     },
     {
@@ -2180,6 +2468,7 @@
         "number": 10,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "277"
     },
     {
@@ -2187,6 +2476,7 @@
         "number": 11,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "278"
     },
     {
@@ -2194,6 +2484,7 @@
         "number": 12,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "292"
     },
     {
@@ -2201,6 +2492,7 @@
         "number": 13,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "286"
     },
     {
@@ -2208,6 +2500,7 @@
         "number": 14,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "287"
     },
     {
@@ -2215,6 +2508,7 @@
         "number": 15,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "288"
     },
     {
@@ -2222,6 +2516,7 @@
         "number": 16,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "274"
     },
     {
@@ -2229,6 +2524,7 @@
         "number": 17,
         "shape": "saga",
         "set": "VGE",
+        "rotated": false,
         "position": "275"
     },
     {
@@ -2236,6 +2532,7 @@
         "number": 18,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "276"
     },
     {
@@ -2243,6 +2540,7 @@
         "number": 19,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "280"
     },
     {
@@ -2250,6 +2548,7 @@
         "number": 20,
         "shape": "normal",
         "set": "VGE",
+        "rotated": false,
         "position": "283"
     },
     {

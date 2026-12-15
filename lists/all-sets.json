@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "TTB",
+            "set_name": "Microstonesoup \u2014 Tattered Toybox",
+            "formats": "Stonesoup"
+        },
+        {
             "set_code": "VGE",
             "set_name": "Voc-Gal Echoes",
             "formats": "Standard"
